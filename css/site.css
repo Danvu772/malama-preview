@@ -1,0 +1,18 @@
+/* What the static site needs beyond the theme's styles.css: the font, and the few WordPress block
+   styles that the pages used. Loaded first, so styles.css still wins. */
+@font-face { font-family: 'Montserrat'; font-style: normal; font-display: swap; font-weight: 100 900; src: url(/malama-preview/fonts/montserrat-latin-wght-normal.woff2) format('woff2'); }
+@font-face { font-family: 'Montserrat'; font-style: italic; font-display: swap; font-weight: 100 900; src: url(/malama-preview/fonts/montserrat-latin-wght-italic.woff2) format('woff2'); }
+@font-face { font-family: 'Montserrat'; font-style: normal; font-display: swap; font-weight: 100 900; src: url(/malama-preview/fonts/montserrat-latin-ext-wght-normal.woff2) format('woff2'); unicode-range: U+0100-02BA, U+1E00-1E9F; }
+
+figure { margin: 0; }
+figure.wp-block-image { margin-bottom: 1em; }
+.wp-block-image img { box-sizing: border-box; height: auto; max-width: 100%; vertical-align: bottom; }
+.wp-block-image .aligncenter, .wp-block-image .alignleft, .wp-block-image .alignright { display: table; }
+.wp-block-image .alignleft { float: left; margin: .5em 1em .5em 0; }
+.wp-block-image .alignright { float: right; margin: .5em 0 .5em 1em; }
+.wp-block-image .aligncenter { margin: 0 auto; }
+.wp-block-image figcaption { margin: .5em 0 1em; text-align: center; color: #2F2F2F; }
+.wp-block-gallery { display: flex; flex-wrap: wrap; gap: .5em; margin: 0; }
+.wp-block-gallery .wp-block-image { display: flex; flex-grow: 1; margin: 0; width: calc(33.333% - .34em); }
+.wp-block-gallery img { flex: 1 0 0%; width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 599px) { .wp-block-gallery .wp-block-image { width: calc(50% - .25em); } }
